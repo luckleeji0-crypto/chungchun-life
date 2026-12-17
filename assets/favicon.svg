@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="청춘더하기 광명하안점">
+  <rect x="1.4" y="1.4" width="29.2" height="29.2" rx="9" fill="#ECE7F6" stroke="#4E3E75" stroke-width="1.6"/>
+  <path d="M16 24V13.5" stroke="#4E3E75" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M16 16.5c0-3.6 2.6-6.2 6-6.6-.2 3.8-2.6 6.3-6 6.6Z" fill="#9C8CBC"/>
+  <path d="M16 19.4c0-3.2-2.4-5.6-5.6-6 .2 3.4 2.4 5.7 5.6 6Z" fill="#4E3E75" opacity=".75"/>
+</svg>
