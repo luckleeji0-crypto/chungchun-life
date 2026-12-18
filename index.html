@@ -408,6 +408,78 @@
   .goseul-card .goseul-note{margin-top:10px; font-size:13px; line-height:1.7; color:var(--ink-mute)}
   .goseul-card .goseul-status{display:inline-flex; margin-top:14px; padding:5px 12px; border-radius:999px; background:var(--lavender-pale); color:var(--plum-deep); font-size:12.5px; font-weight:700; letter-spacing:.03em}
 
+  /* ── 상담·무료 체험 예약 ──────────────────────────────── */
+  .reserve-band{position:relative; background:linear-gradient(180deg,rgba(236,231,246,.72),rgba(251,248,241,.18)); border-top:1px solid var(--line)}
+  .reserve-grid{display:grid; grid-template-columns:.86fr 1.14fr; gap:44px; align-items:start}
+  .reserve-steps{list-style:none; margin:26px 0 0; padding:0; display:grid; gap:10px}
+  .reserve-steps li{display:grid; grid-template-columns:34px 1fr; gap:12px; align-items:start; background:rgba(255,255,255,.78); border:1px solid var(--line); border-radius:14px; padding:13px 16px}
+  .reserve-steps .step-no{display:grid; place-items:center; width:32px; height:32px; border-radius:50%; background:var(--lavender-pale); color:var(--plum); font-family:var(--serif); font-size:13px; font-weight:700}
+  .reserve-steps strong{display:block; font-size:15px; line-height:1.5; color:var(--ink); font-weight:700}
+  .reserve-steps .rstep-desc{display:block; font-size:13px; line-height:1.6; color:var(--ink-mute)}
+  .reserve-call{margin:16px 0 0; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px; display:grid; gap:5px}
+  .reserve-call p{margin:0; font-size:13.5px; line-height:1.65; color:var(--ink-mute)}
+  .reserve-call .tel-big{justify-self:start; display:inline-flex; align-items:center; gap:7px; font-family:var(--serif); font-size:19px; font-weight:700; color:var(--plum-deep); border-bottom:1px solid var(--lavender); line-height:1.4}
+  .reserve-call .tel-big .ic{width:17px; height:17px}
+  .reserve-card{background:var(--card); border:1px solid var(--line); border-radius:24px; padding:30px 30px 28px; box-shadow:var(--shadow-lift)}
+  .rform-top{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 14px; margin:0; padding-bottom:14px; border-bottom:1px dashed var(--line-strong)}
+  .rform-top strong{font-family:var(--serif); font-size:19px; font-weight:700; color:var(--plum-deep); letter-spacing:-0.02em}
+  .rform-top span{font-size:12.5px; color:var(--ink-mute)}
+  .reserve-form{display:grid; gap:17px}
+  .rrow{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .rfield{display:grid; gap:7px; min-width:0}
+  fieldset.rfield{border:0; margin:0; padding:0}
+  .rlabel{font-size:14px; font-weight:700; color:var(--plum-deep); line-height:1.45; padding:0}
+  .rfield .opt{font-weight:600; color:var(--ink-mute); font-size:12.5px}
+  .rfield .req{color:var(--coral); font-weight:700}
+  .rfield input[type="text"],.rfield input[type="tel"],.rfield select,.rfield textarea{
+    width:100%; font-family:var(--sans); font-size:16px; color:var(--ink); background:#FDFCFA;
+    border:1.5px solid var(--line-strong); border-radius:12px; padding:12px 14px; min-height:50px; line-height:1.5;
+    transition:border-color .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .rfield textarea{resize:vertical; min-height:96px}
+  .rfield input::placeholder,.rfield textarea::placeholder{color:#958BA4}
+  .rfield input:focus,.rfield select:focus,.rfield textarea:focus{outline:none; border-color:var(--plum); background:#fff; box-shadow:0 0 0 3px rgba(156,140,188,.28)}
+  .rfield.has-error input[type="text"],.rfield.has-error input[type="tel"],.rfield.has-error textarea{border-color:var(--coral); background:#FFF9F6}
+  .rerr{margin:0; font-size:13px; font-weight:700; color:var(--coral-deep); line-height:1.5}
+  .rerr::before{content:"! "; font-weight:800}
+  .rchips{display:flex; flex-wrap:wrap; gap:8px}
+  .rchip{position:relative; display:inline-flex}
+  .rchip input{position:absolute; inset:0; opacity:0; margin:0; cursor:pointer}
+  .rchip span{display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:9px 17px; border-radius:999px; border:1.5px solid var(--line-strong); background:#FDFCFA; font-size:14.5px; font-weight:600; color:var(--ink-soft); transition:background .15s ease, border-color .15s ease, color .15s ease; cursor:pointer}
+  .rchip input:checked + span{background:var(--plum); border-color:var(--plum); color:#fff}
+  .rchip input:focus-visible + span{outline:3px solid var(--coral); outline-offset:2px}
+  .rselect{position:relative}
+  .rselect select{appearance:none; -webkit-appearance:none; padding-right:42px; cursor:pointer}
+  .rselect::after{content:""; position:absolute; right:18px; top:50%; width:8px; height:8px; border-right:2px solid var(--plum); border-bottom:2px solid var(--plum); transform:translateY(-70%) rotate(45deg); pointer-events:none}
+  .rconsent{gap:8px}
+  .rcheck{display:flex; align-items:flex-start; gap:10px; cursor:pointer; font-size:14.5px; line-height:1.55; color:var(--ink); font-weight:700}
+  .rcheck input{appearance:none; -webkit-appearance:none; flex:none; width:22px; height:22px; margin:1px 0 0; border:1.5px solid var(--line-strong); border-radius:6px; background:#fff; cursor:pointer; position:relative; transition:background .15s ease, border-color .15s ease}
+  .rcheck input:checked{background:var(--plum); border-color:var(--plum)}
+  .rcheck input:checked::after{content:""; position:absolute; left:6.5px; top:2px; width:6px; height:11px; border-right:2.5px solid #fff; border-bottom:2.5px solid #fff; transform:rotate(40deg)}
+  .rconsent.has-error .rcheck input{border-color:var(--coral)}
+  .rpolicy{border:1px solid var(--line); border-radius:12px; background:#FAF8F4; font-size:13px; line-height:1.65; color:var(--ink-soft)}
+  .rpolicy summary{cursor:pointer; padding:10px 14px; font-weight:700; color:var(--plum); font-size:13px; list-style:none; display:flex; align-items:center; gap:8px}
+  .rpolicy summary::-webkit-details-marker{display:none}
+  .rpolicy summary::after{content:"+"; margin-left:auto; font-weight:700; font-size:15px; line-height:1}
+  .rpolicy[open] summary::after{content:"−"}
+  .rpolicy-body{padding:0 14px 12px; display:grid; gap:4px}
+  .rpolicy-body p{margin:0}
+  .rpolicy-body strong{color:var(--plum-deep)}
+  .rsubmit{width:100%; margin-top:2px}
+  .rhint{margin:-6px 0 0; text-align:center; font-size:12.5px; line-height:1.6; color:var(--ink-mute)}
+  .rresult{margin-top:18px; border:1.5px solid var(--plum); background:linear-gradient(160deg,#FFFFFF 0%,#F3EFF9 100%); border-radius:18px; padding:20px 20px 18px; display:grid; gap:10px}
+  .rresult[hidden]{display:none}
+  .rresult-title{margin:0; display:flex; align-items:flex-start; gap:8px; font-family:var(--serif); font-size:17px; font-weight:700; color:var(--plum-deep); line-height:1.45; letter-spacing:-0.01em}
+  .rresult-title .ic{width:18px; height:18px; margin-top:3px; color:var(--plum)}
+  .rresult-desc{margin:0; font-size:13.5px; line-height:1.7; color:var(--ink-soft)}
+  .rresult-desc a{color:var(--plum-deep); font-weight:700; border-bottom:1px solid var(--lavender)}
+  .rpreview{margin:0; padding:13px 15px; border-radius:12px; background:#fff; border:1px solid var(--line); font-family:var(--sans); font-size:13.5px; line-height:1.65; color:var(--ink-soft); white-space:pre-wrap; word-break:break-word; max-height:240px; overflow:auto}
+  .rresult-actions{display:flex; flex-wrap:wrap; gap:8px}
+  .rbtn-sm{min-height:46px; padding:10px 16px; font-size:14px; gap:7px}
+  .rbtn-sm .ic{width:16px; height:16px}
+  .rcopy-status{margin:0; font-size:13px; font-weight:700; color:var(--plum)}
+  .rcopy-status:empty{display:none}
+
   /* ── 푸터 ─────────────────────────────────────────────── */
   footer{border-top:1px solid var(--line); background:var(--paper-deep); padding:50px 0 42px}
   .foot-top{display:flex; flex-wrap:wrap; gap:20px 48px; align-items:flex-start; justify-content:space-between}
@@ -425,11 +497,18 @@
   .copyright{margin:8px 0 0; font-size:12.5px; color:var(--ink-mute)}
 
   /* ── 반응형 ───────────────────────────────────────────── */
+  @media (max-width:1160px){
+    .nav{gap:14px; font-size:13.5px}
+  }
   @media (max-width:1080px){
     .nav{gap:14px; font-size:13.5px}
     .wrap{padding:0 24px}
     .hero .wrap{gap:38px}
     .theme-card{grid-template-columns:118px 1fr; gap:14px}
+  }
+  @media (max-width:1060px){
+    .nav{display:none}
+    .header-cta{margin-left:auto}
   }
   @media (max-width:960px){
     .nav{display:none}
@@ -448,6 +527,7 @@
     .blog-card{grid-template-columns:160px 1fr; gap:20px}
     .blog-card .btn{grid-column:1 / -1; width:100%}
     .goseul-card{grid-template-columns:150px 1fr; gap:20px}
+    .reserve-grid{grid-template-columns:1fr; gap:30px}
     section{padding:70px 0}
   }
   @media (max-width:820px){
@@ -513,6 +593,13 @@
     .goseul-band{padding:0 0 56px}
     .goseul-card{grid-template-columns:1fr; padding:20px; gap:16px}
     .goseul-card .photo{aspect-ratio:16/10}
+    .reserve-grid{gap:24px}
+    .reserve-steps{margin-top:20px}
+    .reserve-steps li{padding:12px 14px}
+    .reserve-card{padding:20px 16px 18px; border-radius:20px}
+    .reserve-form{gap:16px}
+    .rrow{grid-template-columns:1fr; gap:16px}
+    .rresult-actions .btn,.rbtn-sm{width:100%}
     .foot-info{grid-template-columns:1fr; gap:8px}
     .foot-info > div{grid-template-columns:78px 1fr}
   }
@@ -574,6 +661,14 @@
     <path d="M20 4c-8 0-13 3.4-13 9.5 0 3 2 5.5 5.2 5.5C18 19 20 12 20 4Z"/>
     <path d="M4 21c1.6-4.4 4.2-7.6 8-9.6"/>
   </symbol>
+  <symbol id="ic-sms" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.5 5.5h15A1.5 1.5 0 0 1 21 7v8.5a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5v-3.5h-1A1.5 1.5 0 0 1 3 15.5V7a1.5 1.5 0 0 1 1.5-1.5Z"/>
+    <path d="M7.5 9.6h9M7.5 12.8h5.5"/>
+  </symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8.5" y="8.5" width="11" height="11" rx="2"/>
+    <path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/>
+  </symbol>
 </svg>
 
 <header class="site-header">
@@ -597,6 +692,7 @@
       <a href="#pricing">이용 요금</a>
       <a href="#space">공간</a>
       <a href="#faq">자주 묻는 질문</a>
+      <a href="#reserve">예약 신청</a>
       <a href="#location">오시는 길</a>
     </nav>
     <a class="header-cta" href="tel:01056736037" aria-label="전화 문의 010-5673-6037">
@@ -618,6 +714,10 @@
           <a class="btn btn-primary" href="tel:01056736037">
             <svg class="ic" aria-hidden="true"><use href="#ic-phone"/></svg>
             전화 문의 010-5673-6037
+          </a>
+          <a class="btn btn-ghost" href="#reserve">
+            <svg class="ic" aria-hidden="true"><use href="#ic-sms"/></svg>
+            온라인 예약 신청
           </a>
           <a class="btn btn-ghost" href="#trial">하루 무료 체험 보기</a>
         </div>
@@ -1027,6 +1127,145 @@
     </div>
   </section>
 
+  <!-- ── 상담·무료 체험 예약 ───────────────────────────── -->
+  <section id="reserve" class="reserve-band" aria-labelledby="reserve-title">
+    <div class="wrap reserve-grid">
+      <div class="reserve-info">
+        <div class="sec-head" style="margin-bottom:0">
+          <p class="sec-kicker">Reserve</p>
+          <h2 id="reserve-title">상담·무료 체험 예약</h2>
+          <p class="sec-lead">온라인으로 간단히 신청서를 남겨 주시면 확인 후 문자나 전화로 안내해 드립니다. 하루 무료 체험과 초기 인지 검사(무료), 상담 모두 이곳에서 신청하실 수 있습니다.</p>
+        </div>
+        <ol class="reserve-steps" aria-label="예약 신청 진행 순서">
+          <li>
+            <span class="step-no" aria-hidden="true">01</span>
+            <div>
+              <strong>신청서 작성</strong>
+              <span class="rstep-desc">이름, 연락처와 궁금한 점을 적어 주세요.</span>
+            </div>
+          </li>
+          <li>
+            <span class="step-no" aria-hidden="true">02</span>
+            <div>
+              <strong>문자 보내기</strong>
+              <span class="rstep-desc">버튼을 누르면 문자 앱에 내용이 채워집니다. 그대로 보내 주세요.</span>
+            </div>
+          </li>
+          <li>
+            <span class="step-no" aria-hidden="true">03</span>
+            <div>
+              <strong>확인 후 연락</strong>
+              <span class="rstep-desc">운영 시간 내에 확인해 상담·체험 일정을 안내해 드립니다.</span>
+            </div>
+          </li>
+        </ol>
+        <div class="reserve-call">
+          <p>온라인 신청이 어려우시면 전화로 편하게 문의해 주세요.</p>
+          <a class="tel-big" href="tel:01056736037" aria-label="전화 문의 010-5673-6037">
+            <svg class="ic" aria-hidden="true"><use href="#ic-phone"/></svg>
+            010-5673-6037
+          </a>
+          <p>월~금 09:00~18:00 · 토 11:00~15:00 자유 오픈살롱 (일요일 휴무)</p>
+        </div>
+      </div>
+
+      <div class="reserve-card">
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <p class="rform-top"><strong>온라인 예약 신청서</strong><span><span class="req">*</span> 표시는 필수 항목입니다</span></p>
+
+          <div class="rrow">
+            <div class="rfield" id="rvNameField">
+              <label class="rlabel" for="rvName">신청자 이름 <span class="req" aria-hidden="true">*</span></label>
+              <input id="rvName" name="name" type="text" autocomplete="name" placeholder="예: 홍길동" required aria-required="true" aria-describedby="rvNameErr">
+              <p class="rerr" id="rvNameErr" role="alert" hidden></p>
+            </div>
+            <div class="rfield" id="rvPhoneField">
+              <label class="rlabel" for="rvPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
+              <input id="rvPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required aria-required="true" aria-describedby="rvPhoneErr">
+              <p class="rerr" id="rvPhoneErr" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <fieldset class="rfield">
+            <legend class="rlabel">어르신과의 관계 <span class="opt">(선택)</span></legend>
+            <div class="rchips">
+              <label class="rchip"><input type="radio" name="relation" value="본인"><span>본인</span></label>
+              <label class="rchip"><input type="radio" name="relation" value="자녀·보호자"><span>자녀·보호자</span></label>
+              <label class="rchip"><input type="radio" name="relation" value="기타"><span>기타</span></label>
+            </div>
+          </fieldset>
+
+          <div class="rfield">
+            <label class="rlabel" for="rvProgram">관심 프로그램 <span class="opt">(선택)</span></label>
+            <div class="rselect">
+              <select id="rvProgram" name="program">
+                <option value="">선택해 주세요</option>
+                <option value="일대일 인지·정서 케어">일대일 인지·정서 케어</option>
+                <option value="내방형 인지 프로그램">내방형 인지 프로그램</option>
+                <option value="방문 인지 케어">방문 인지 케어</option>
+                <option value="잘 모르겠음">잘 모르겠음</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="rfield">
+            <label class="rlabel" for="rvTime">희망하시는 요일·시간대 <span class="opt">(선택)</span></label>
+            <input id="rvTime" name="time" type="text" maxlength="60" placeholder="예: 화요일 오전, 토요일 낮">
+          </div>
+
+          <div class="rfield">
+            <label class="rlabel" for="rvMessage">문의 내용 <span class="opt">(선택)</span></label>
+            <textarea id="rvMessage" name="message" rows="3" maxlength="400" placeholder="궁금하신 점이나 어르신에 대해 알려 주실 내용을 편하게 적어 주세요."></textarea>
+          </div>
+
+          <div class="rfield rconsent" id="rvAgreeField">
+            <label class="rcheck">
+              <input type="checkbox" id="rvAgree" name="agree" required aria-required="true" aria-describedby="rvAgreeErr">
+              <span>개인정보 수집·이용에 동의합니다 <span class="req">(필수)</span></span>
+            </label>
+            <details class="rpolicy">
+              <summary>개인정보 수집·이용 안내 보기</summary>
+              <div class="rpolicy-body">
+                <p><strong>수집 항목</strong> · 이름, 연락처, 문의 내용</p>
+                <p><strong>수집 목적</strong> · 상담 및 예약 안내</p>
+                <p><strong>보유 기간</strong> · 상담 완료 후 3개월</p>
+                <p>동의를 거부하실 수 있으며, 동의하지 않으시면 상담과 예약 신청이 제한됩니다.</p>
+              </div>
+            </details>
+            <p class="rerr" id="rvAgreeErr" role="alert" hidden></p>
+          </div>
+
+          <button class="btn btn-primary rsubmit" type="submit">
+            <svg class="ic" aria-hidden="true"><use href="#ic-sms"/></svg>
+            문자로 예약 신청하기
+          </button>
+          <p class="rhint">버튼을 누르면 문자 앱에 신청 내용이 채워집니다. 문자 앱에서 전송 버튼을 눌러 보내 주세요.</p>
+        </form>
+
+        <div class="rresult" id="reserveResult" hidden role="region" aria-label="문자 전송 안내" tabindex="-1">
+          <p class="rresult-title"><svg class="ic" aria-hidden="true"><use href="#ic-sms"/></svg>문자 앱이 열리면 그대로 보내 주세요.</p>
+          <p class="rresult-desc">안 되면 <a href="tel:01056736037">010-5673-6037</a>로 전화 주세요. PC에서는 <strong>내용 복사</strong> 버튼으로 아래 내용을 복사해 보내실 수 있습니다.</p>
+          <pre class="rpreview" id="reservePreview" aria-label="문자로 보낼 내용"></pre>
+          <div class="rresult-actions">
+            <button type="button" class="btn btn-ghost rbtn-sm" id="reserveCopy">
+              <svg class="ic" aria-hidden="true"><use href="#ic-copy"/></svg>
+              내용 복사
+            </button>
+            <a class="btn btn-ghost rbtn-sm" id="reserveSmsLink" href="sms:01056736037">
+              <svg class="ic" aria-hidden="true"><use href="#ic-sms"/></svg>
+              문자 앱 다시 열기
+            </a>
+            <a class="btn btn-primary rbtn-sm" href="tel:01056736037">
+              <svg class="ic" aria-hidden="true"><use href="#ic-phone"/></svg>
+              전화 주세요
+            </a>
+          </div>
+          <p class="rcopy-status" id="reserveCopyStatus" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── 자주 묻는 질문 ─────────────────────────────────── -->
   <section id="faq" class="faq-band" aria-labelledby="faq-title">
     <div class="wrap">
@@ -1202,6 +1441,7 @@
         <a href="#pricing">이용 요금</a>
         <a href="#space">공간</a>
         <a href="#faq">자주 묻는 질문</a>
+        <a href="#reserve">예약 신청</a>
         <a href="#location">오시는 길</a>
         <a href="https://blog.naver.com/ajumma10003" target="_blank" rel="noopener">네이버 블로그 청춘+ 라이프</a>
         <a href="#goseul">고슬</a>
@@ -1291,6 +1531,19 @@
         "https://blog.naver.com/ajumma10003"
       ],
       "priceRange": "월 90,000원~160,000원",
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "상담·무료 체험 예약 신청",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://luckleeji0-crypto.github.io/chungchun-life/#reserve",
+          "inLanguage": "ko-KR",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        }
+      },
       "serviceType": [
         "일대일 인지·정서 케어",
         "내방형 인지 프로그램",
@@ -1381,6 +1634,171 @@
     }
   ]
 }
+</script>
+
+<!-- ── 예약 신청서: 문자(SMS) 보내기 ───────────────────────── -->
+<script>
+(function () {
+  var form = document.getElementById('reserveForm');
+  if (!form) return;
+
+  var PHONE = '01056736037';
+  var result = document.getElementById('reserveResult');
+  var preview = document.getElementById('reservePreview');
+  var smsLink = document.getElementById('reserveSmsLink');
+  var copyBtn = document.getElementById('reserveCopy');
+  var copyStatus = document.getElementById('reserveCopyStatus');
+
+  var fields = {
+    name: document.getElementById('rvName'),
+    phone: document.getElementById('rvPhone'),
+    program: document.getElementById('rvProgram'),
+    time: document.getElementById('rvTime'),
+    message: document.getElementById('rvMessage'),
+    agree: document.getElementById('rvAgree')
+  };
+  var errs = {
+    name: { box: document.getElementById('rvNameField'), el: document.getElementById('rvNameErr') },
+    phone: { box: document.getElementById('rvPhoneField'), el: document.getElementById('rvPhoneErr') },
+    agree: { box: document.getElementById('rvAgreeField'), el: document.getElementById('rvAgreeErr') }
+  };
+
+  // iOS는 sms:010...&body=, Android는 sms:010...?body= 형식을 쓴다.
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+  function setError(key, msg) {
+    var e = errs[key];
+    if (!e) return;
+    var field = fields[key];
+    if (msg) {
+      e.el.textContent = msg;
+      e.el.hidden = false;
+      e.box.classList.add('has-error');
+      if (field) field.setAttribute('aria-invalid', 'true');
+    } else {
+      e.el.textContent = '';
+      e.el.hidden = true;
+      e.box.classList.remove('has-error');
+      if (field) field.removeAttribute('aria-invalid');
+    }
+  }
+
+  function digits(v) { return (v || '').replace(/[^0-9]/g, ''); }
+
+  function validate() {
+    var firstBad = null;
+    var nameVal = fields.name.value.trim();
+    var phoneDigits = digits(fields.phone.value);
+
+    if (!nameVal) {
+      setError('name', '신청자 이름을 입력해 주세요.');
+      firstBad = firstBad || fields.name;
+    } else {
+      setError('name', '');
+    }
+
+    if (!phoneDigits) {
+      setError('phone', '연락처를 입력해 주세요.');
+      firstBad = firstBad || fields.phone;
+    } else if (!/^0\d{8,10}$/.test(phoneDigits)) {
+      setError('phone', '연락처를 다시 확인해 주세요. 예: 010-1234-5678');
+      firstBad = firstBad || fields.phone;
+    } else {
+      setError('phone', '');
+    }
+
+    if (!fields.agree.checked) {
+      setError('agree', '개인정보 수집·이용에 동의해 주세요.');
+      firstBad = firstBad || fields.agree;
+    } else {
+      setError('agree', '');
+    }
+
+    if (firstBad) {
+      result.hidden = true;
+      firstBad.focus();
+      return null;
+    }
+
+    var relationEl = form.querySelector('input[name="relation"]:checked');
+    var lines = ['[청춘더하기 광명하안점 상담·무료 체험 예약 신청]'];
+    lines.push('이름: ' + nameVal);
+    lines.push('연락처: ' + fields.phone.value.trim());
+    if (relationEl) lines.push('관계: ' + relationEl.value);
+    if (fields.program.value) lines.push('관심 프로그램: ' + fields.program.value);
+    if (fields.time.value.trim()) lines.push('희망 요일·시간대: ' + fields.time.value.trim());
+    if (fields.message.value.trim()) lines.push('문의 내용: ' + fields.message.value.trim());
+    return lines.join('\n');
+  }
+
+  function buildSmsHref(body) {
+    var sep = isIOS ? '&body=' : '?body=';
+    return 'sms:' + PHONE + sep + encodeURIComponent(body);
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) resolve(); else reject(new Error('copy failed'));
+      } catch (err) {
+        document.body.removeChild(ta);
+        reject(err);
+      }
+    });
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var body = validate();
+    if (!body) return;
+
+    var href = buildSmsHref(body);
+    preview.textContent = body;
+    smsLink.setAttribute('href', href);
+    copyStatus.textContent = '';
+    result.hidden = false;
+    if (result.scrollIntoView) result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    try { result.focus({ preventScroll: true }); } catch (e) {}
+
+    // 문자 앱 열기 (결과 안내가 화면에 그려진 뒤 이동)
+    window.setTimeout(function () {
+      window.location.href = href;
+    }, 60);
+  });
+
+  fields.name.addEventListener('input', function () {
+    if (fields.name.value.trim()) setError('name', '');
+  });
+  fields.phone.addEventListener('input', function () {
+    if (/^0\d{8,10}$/.test(digits(fields.phone.value))) setError('phone', '');
+  });
+  fields.agree.addEventListener('change', function () {
+    if (fields.agree.checked) setError('agree', '');
+  });
+
+  copyBtn.addEventListener('click', function () {
+    var text = preview.textContent || '';
+    if (!text) return;
+    copyText(text).then(function () {
+      copyStatus.textContent = '복사했어요. 문자 앱이나 받는 사람 칸에 붙여넣어 보내 주세요.';
+    }).catch(function () {
+      copyStatus.textContent = '자동 복사가 되지 않았어요. 위 내용을 길게 눌러 직접 복사해 주세요.';
+    });
+  });
+})();
 </script>
 </body>
 </html>
