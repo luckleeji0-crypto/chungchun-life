@@ -139,6 +139,14 @@
     line-height:1.42; letter-spacing:-0.03em; margin:0 0 20px; color:var(--ink);
   }
   h1 em{font-style:normal; color:var(--plum)}
+  /* 히어로 대표 문구: 한 줄 안내 + 핵심 약속 */
+  .hero-title{font-size:clamp(27px,3vw,40px); line-height:1.38}
+  .hero-title .ht-lead{
+    display:block; font-size:clamp(18px,1.72vw,24px); font-weight:600; line-height:1.55;
+    letter-spacing:-0.02em; color:var(--ink-soft); margin:0 0 8px;
+  }
+  .hero-title .ht-main{display:block}
+  .hero-title .ht-nw{white-space:nowrap}
   .hero-lead{font-size:17.5px; line-height:1.85; color:var(--ink-soft); margin:0 0 28px; max-width:34em}
   .cta-row{display:flex; flex-wrap:wrap; gap:12px}
   .btn{
@@ -549,6 +557,8 @@
     .header-cta .cta-prefix{display:none}
     .hero .wrap{padding-top:38px; padding-bottom:56px; gap:36px}
     h1{font-size:clamp(28px,8vw,36px); margin-bottom:16px}
+    .hero-title{font-size:clamp(24px,7vw,30px); line-height:1.36}
+    .hero-title .ht-lead{font-size:clamp(17px,4.7vw,20px); margin-bottom:6px}
     .hero-lead{font-size:16px; margin-bottom:22px}
     .btn{width:100%; min-height:54px; font-size:16px; padding:14px 20px}
     .cta-row{gap:10px}
@@ -708,7 +718,10 @@
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">광명시 하안동 · 청춘더하기 광명하안점</p>
-        <h1 id="hero-title">어르신의 속도에 맞춰,<br><em>마음까지 함께 살피는</em><br>인지·정서 케어</h1>
+        <h1 id="hero-title" class="hero-title">
+          <span class="ht-lead">부모님 곁을 지키는 가족이 <span class="ht-nw">먼저 지치지 않도록,</span></span>
+          <span class="ht-main"><em>주 1회 1:1 맞춤</em> 인지정서케어.</span>
+        </h1>
         <p class="hero-lead">청춘더하기 광명하안점은 어르신 한 분 한 분의 상태와 관심사에 맞춰 대화와 인지, 정서, 신체 활동을 함께합니다. 센터에서 만나는 내방형 인지 프로그램과 선생님이 직접 찾아가는 방문 인지 케어를 모두 운영합니다.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="tel:01056736037">
