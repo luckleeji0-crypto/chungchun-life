@@ -504,6 +504,20 @@
   .disclaimer{margin:20px 0 0; font-size:13px; line-height:1.75; color:var(--ink-mute)}
   .copyright{margin:8px 0 0; font-size:12.5px; color:var(--ink-mute)}
 
+  /* ── 방문형 1:1 ────────────────────────────────────────── */
+  .visit-band{background:linear-gradient(180deg,rgba(241,236,244,.75),rgba(251,248,241,.25)); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .visit-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center}
+  .visit-points{list-style:none; margin:24px 0 0; padding:0; display:grid; gap:12px}
+  .visit-points li{display:grid; grid-template-columns:36px 1fr; gap:14px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px}
+  .visit-points .vno{display:grid; place-items:center; width:34px; height:34px; border-radius:11px; background:var(--lavender-pale); color:var(--plum-deep); font-family:var(--serif); font-size:13.5px; font-weight:700; flex:none}
+  .visit-points h3{margin:0 0 3px; font-family:var(--serif); font-size:17.5px; font-weight:600; color:var(--plum-deep); line-height:1.4; letter-spacing:-0.02em}
+  .visit-points p{margin:0; font-size:14px; line-height:1.68; color:var(--ink-soft)}
+  .visit-visual{position:relative}
+  .visit-photo{aspect-ratio:4/3; border-radius:24px; box-shadow:var(--shadow-lift)}
+  .visit-badge{margin-top:14px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+  .visit-badge strong{display:block; font-family:var(--serif); font-size:16px; color:var(--plum-deep)}
+  .visit-badge span{font-size:13.5px; color:var(--ink-mute)}
+
   /* ── 반응형 ───────────────────────────────────────────── */
   @media (max-width:1160px){
     .nav{gap:14px; font-size:13.5px}
@@ -526,6 +540,7 @@
     .hero-visual{padding-bottom:6px}
     .situation-grid{grid-template-columns:repeat(2,1fr)}
     .care-grid{grid-template-columns:1fr}
+    .visit-grid{grid-template-columns:1fr; gap:30px}
     .trial-band .wrap{grid-template-columns:1fr; gap:30px}
     .trial-visual{display:none}
     .trust-grid{grid-template-columns:1fr; gap:30px}
@@ -576,6 +591,9 @@
     .sec-lead{font-size:15.5px}
     .situation-grid{grid-template-columns:1fr; gap:12px}
     .situation{padding:20px 18px}
+    .visit-points li{padding:14px 15px; grid-template-columns:32px 1fr; gap:12px}
+    .visit-points .vno{width:30px; height:30px; font-size:12.5px}
+    .visit-points h3{font-size:16.5px}
     .care-photo{aspect-ratio:3/2}
     .care-body{padding:20px 18px 22px}
     .subhead{margin:40px 0 16px}
@@ -693,6 +711,7 @@
     <nav class="nav" aria-label="주요 섹션">
       <a href="#situations">이런 분께</a>
       <a href="#programs">프로그램</a>
+      <a href="#visit">방문형 1:1</a>
       <a href="#trial">무료 체험</a>
       <a href="#pricing">이용 요금</a>
       <a href="#space">공간</a>
@@ -966,6 +985,63 @@
         </article>
       </div>
       <p class="photo-note">사진은 청춘+ 라이프 블로그에 남긴 실제 수업과 센터 공간 기록입니다. 모든 사진은 <a href="https://blog.naver.com/ajumma10003" target="_blank" rel="noopener">블로그</a>에서 더 보실 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ── 방문형 1:1 인지·정서 케어 ──────────────────────── -->
+  <section id="visit" class="visit-band" aria-labelledby="visit-title">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="sec-kicker">Home Visit · 1:1</p>
+        <h2 id="visit-title">어르신이 계신 집으로 찾아가는<br>방문형 1:1 인지·정서 케어</h2>
+        <p class="sec-lead">거동이나 외출이 부담스러운 부모님도 익숙한 집에서 편하게 대화·인지·정서 활동을 이어가실 수 있습니다. 주 1회 1:1 맞춤으로 진행하며, 일정과 이용 방법은 보호자분과 편하게 상담해 드립니다.</p>
+        <ul class="visit-points" aria-label="방문형 1:1 특징">
+          <li>
+            <span class="vno" aria-hidden="true">01</span>
+            <div>
+              <h3>익숙한 집에서 1:1 맞춤 수업</h3>
+              <p>낯선 곳으로 이동하는 긴장감 없이, 어르신의 컨디션과 관심사에 맞춘 같은 방식의 인지·정서 활동을 댁에서 진행합니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="vno" aria-hidden="true">02</span>
+            <div>
+              <h3>장기요양 등급이 없어도 이용 가능</h3>
+              <p>등급을 받지 않으신 부모님도 편하게 시작하실 수 있습니다. 혼자 계신 시간이 걱정되는 보호자분께 맞춘 주 1회 돌봄 루틴을 함께 만듭니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="vno" aria-hidden="true">03</span>
+            <div>
+              <h3>초기 인지 검사 무료 상담</h3>
+              <p>지금 부모님 상태가 궁금하실 때 부담 없이 먼저 확인해 보세요. 전화 한 통이나 아래 예약 신청으로 상담을 잡으실 수 있습니다.</p>
+            </div>
+          </li>
+        </ul>
+        <div class="cta-row" style="margin-top:26px">
+          <a class="btn btn-primary" href="tel:01056736037">
+            <svg class="ic" aria-hidden="true"><use href="#ic-phone"/></svg>
+            방문형 상담 010-5673-6037
+          </a>
+          <a class="btn btn-ghost" href="#reserve">
+            <svg class="ic" aria-hidden="true"><use href="#ic-sms"/></svg>
+            방문형 1:1 예약 신청
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-visual">
+        <div class="photo visit-photo">
+          <img src="assets/photos/care-home.jpg" width="860" height="860" alt="집에서 태블릿 화면의 꽃 그림을 함께 보며 활동하는 손" loading="lazy">
+        </div>
+        <div class="visit-badge">
+          <div>
+            <strong>방문형 1:1 인지·정서 케어</strong>
+            <span>월~금 10:00~16:00 (일요일 휴무) · 광명·하안동 상담</span>
+          </div>
+          <span style="font-weight:700; color:var(--coral-deep)">초기 인지 검사 무료</span>
+        </div>
+      </div>
     </div>
   </section>
 
